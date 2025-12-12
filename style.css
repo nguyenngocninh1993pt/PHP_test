@@ -1,0 +1,225 @@
+/* ------------------------------
+   GLOBAL STYLE
+--------------------------------*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f0f2f5;
+    font-family: "Inter", Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ------------------------------
+   APP CONTAINER
+--------------------------------*/
+.container {
+    width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ------------------------------
+   TITLES
+--------------------------------*/
+.title {
+    font-size: 34px;
+    font-weight: 700;
+    color: #c62828;
+    text-shadow: 0 1px 0px #fff;
+    margin-bottom: 25px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #444;
+}
+
+/* ------------------------------
+   TOP BAR
+--------------------------------*/
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar h2 {
+    margin: 0;
+}
+
+/* ------------------------------
+   TABLE STYLE
+--------------------------------*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table th {
+    background: linear-gradient(135deg, #c62828, #e53935);
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+}
+
+tr:hover td {
+    background: #f8f8f8;
+}
+
+/* Empty */
+.text-center {
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    color: #666;
+}
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+.btn {
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    display: inline-block;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.btn-add {
+    background: #43a047;
+    color: white;
+}
+
+.btn-add:hover {
+    background: #2e7d32;
+}
+
+.btn-edit {
+    background: #1e88e5;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #1565c0;
+}
+
+.btn-delete {
+    background: #e53935;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #b71c1c;
+}
+
+.btn-secondary {
+    background: #757575;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #424242;
+}
+
+/* ------------------------------
+   FORM STYLE
+--------------------------------*/
+form {
+    width: 450px;
+    margin-top: 10px;
+}
+
+form label {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #444;
+}
+
+form input {
+    margin-top: 6px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+    background: #fafafa;
+}
+
+form input:focus {
+    border-color: #1e88e5;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.15);
+}
+
+.error {
+    color: #d32f2f;
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+/* ------------------------------
+   ALERTS
+--------------------------------*/
+.alert-success {
+    background: #d4edda;
+    border-left: 5px solid #43a047;
+    padding: 12px 14px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #256029;
+    border-radius: 6px;
+}
+
+/* ------------------------------
+   RESPONSIVE
+--------------------------------*/
+@media (max-width: 950px) {
+    .container {
+        width: 92%;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 100%;
+    }
+}
